@@ -1,5 +1,5 @@
 {% set name = "python-libsbml" %}
-{% set version = "5.21.2" %}
+{% set version = "5.22.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/sbmlteam/python-libsbml/releases/download/v{{ version }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 95c203ffc72c9c1e654a1b2a329c4a7bef3ac4858facc58debdbeab3fe950a7c
+  sha256: 40b57dfa26e9e7e56c836ce542a9a5b2d451ce3f3dba499e04a9459600c9c468
 
 build:
   number: 0
